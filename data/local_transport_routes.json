@@ -1,0 +1,96 @@
+{
+  "last_updated": "2026-06-24",
+  "notes": "Estimated static seed data for Pakistani student travel. Update periodically; do not present as live operator pricing.",
+  "routes": [
+    {
+      "origin": "Islamabad",
+      "destination": "Lahore",
+      "operator": "Daewoo / Faisal Movers / Bilal Travels",
+      "fare_pkr": "2200-2800",
+      "duration_hrs": 5.5,
+      "distance_km": 375,
+      "category": "intercity_bus"
+    },
+    {
+      "origin": "Lahore",
+      "destination": "Islamabad",
+      "operator": "Daewoo / Faisal Movers / Bilal Travels",
+      "fare_pkr": "2200-2800",
+      "duration_hrs": 5.5,
+      "distance_km": 375,
+      "category": "intercity_bus"
+    },
+    {
+      "origin": "Islamabad",
+      "destination": "Murree",
+      "operator": "Local coaster / bus",
+      "fare_pkr": "600-1000",
+      "duration_hrs": 1.8,
+      "distance_km": 65,
+      "category": "intercity_bus"
+    },
+    {
+      "origin": "Rawalpindi",
+      "destination": "Murree",
+      "operator": "Local coaster / bus",
+      "fare_pkr": "550-900",
+      "duration_hrs": 1.6,
+      "distance_km": 55,
+      "category": "intercity_bus"
+    },
+    {
+      "origin": "Islamabad",
+      "destination": "Naran",
+      "operator": "Faisal Movers / local coaster",
+      "fare_pkr": "2200-3200",
+      "duration_hrs": 7.5,
+      "distance_km": 280,
+      "category": "intercity_bus"
+    },
+    {
+      "origin": "Islamabad",
+      "destination": "Hunza",
+      "operator": "Daewoo / NATCO / coaster",
+      "fare_pkr": "5000-7500",
+      "duration_hrs": 14.0,
+      "distance_km": 620,
+      "category": "intercity_bus"
+    },
+    {
+      "origin": "Lahore",
+      "destination": "Murree",
+      "operator": "Daewoo / Faisal Movers",
+      "fare_pkr": "2200-3200",
+      "duration_hrs": 7.0,
+      "distance_km": 530,
+      "category": "intercity_bus"
+    },
+    {
+      "origin": "Lahore",
+      "destination": "Naran",
+      "operator": "Faisal Movers / tourist coach",
+      "fare_pkr": "4000-5800",
+      "duration_hrs": 11.5,
+      "distance_km": 550,
+      "category": "intercity_bus"
+    },
+    {
+      "origin": "Islamabad",
+      "destination": "Rawalpindi",
+      "operator": "Metro Bus / local transport",
+      "fare_pkr": "50-100",
+      "duration_hrs": 0.8,
+      "distance_km": 20,
+      "category": "metro"
+    },
+    {
+      "origin": "Rawalpindi",
+      "destination": "Islamabad",
+      "operator": "Metro Bus / local transport",
+      "fare_pkr": "50-100",
+      "duration_hrs": 0.8,
+      "distance_km": 20,
+      "category": "metro"
+    }
+  ]
+}
