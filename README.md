@@ -1,4 +1,4 @@
-# Pakistan Trip Planner — Upgraded Clean Edition 🇵🇰
+# Pakistan Trip Planner — Upgraded Edition 🇵🇰
 
 A Pakistan-focused **LangGraph + Streamlit** trip planner with a cleaner interface and stronger real-world inputs.
 
@@ -70,7 +70,7 @@ The planner still keeps the original LangGraph structure:
 ## Setup
 
 ```bash
-git clone https://github.com/ahaseeb003/Test.git
+git clone https://github.com/ahaseeb003/AI-Trip-Planner-Agent-
 cd Test
 pip install -r requirements.txt
 streamlit run app.py
